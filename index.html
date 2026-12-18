@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>VELUNA — Skincare Premium</title>
+<meta name="description" content="VELUNA Skincare Premium: cremes, séruns e rituais de cuidado facial com ingredientes botânicos e ciência.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">Frete grátis em compras acima de <b>R$ 199</b> · Use o cupom <b>VELUNA10</b> e ganhe 10% OFF</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio">VEL<span>U</span>NA</a>
+    <nav class="links">
+      <a href="#experiencia">A experiência</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#loja">Loja</a>
+      <a href="#ritual">Seu ritual</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn burger" id="burger" aria-label="Abrir menu">☰</button>
+      <button class="icon-btn" id="openCart" aria-label="Abrir sacola">🛍<span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#experiencia">A experiência</a><a href="#ingredientes">Ingredientes</a><a href="#loja">Loja</a>
+    <a href="#ritual">Seu ritual</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <span class="eyebrow">Skincare premium · Ciência &amp; botânica</span>
+        <h1>Sua pele,<br>em estado <em>de luz.</em></h1>
+        <p class="lead">Fórmulas de alta performance com ativos botânicos selecionados, texturas que abraçam a pele e um ritual pensado para você sentir o produto antes mesmo de abrir o pote.</p>
+        <div class="hero-cta">
+          <a class="btn gold" href="#loja">Comprar agora →</a>
+          <a class="btn ghost" href="#experiencia">Role e abra o pote ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div><b><span data-count="48">0</span> mil+</b><span>clientes cuidando da pele</span></div>
+          <div><b>4,9<span style="color:var(--gold)">★</span></b><span>avaliação média da loja</span></div>
+          <div><b><span data-count="96">0</span>%</b><span>sentiram a pele mais hidratada*</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal in">
+        <div class="arch"><img id="heroImg" src="hero.jpg" alt="Pote de creme VELUNA sobre pedra, com tecidos em tons neutros"></div>
+        <div class="float-card fc1"><img class="fc-img" src="textura.jpg" alt="Textura cremosa do Creme Lumière"><div><b>Textura nuvem</b><small>absorção em segundos</small></div></div>
+        <div class="float-card fc2"><img class="fc-img" src="vitamina-c.jpg" alt="Sérum de vitamina C com laranjas"><div><b>Vitamina C 15%</b><small>luminosidade visível</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- SCROLL JAR EXPERIENCE -->
+  <section class="jar-scroll" id="experiencia">
+    <div class="jar-sticky">
+      <div class="jar-bg-word">VELUNA</div>
+      <div class="jar-hint">Continue rolando ↓</div>
+      <div class="jar-stage">
+        <div class="orb orb1" data-orb><img src="aloe.jpg" alt="Aloe vera"><span>Aloe vera</span></div>
+        <div class="orb orb2" data-orb><img src="vitamina-c.jpg" alt="Vitamina C"><span>Vitamina C</span></div>
+        <div class="orb orb3" data-orb><img src="rosa.jpg" alt="Rosa mosqueta"><span>Rosa mosqueta</span></div>
+        <div class="orb orb4" data-orb><img src="cha-verde.jpg" alt="Chá verde"><span>Chá verde</span></div>
+        <div class="jar-wrap" id="jarWrap">
+          <div class="jar-lid" id="jarLid">VELUNA</div>
+          <div class="jar-cream" id="jarCream"></div>
+          <div class="jar-body">
+            <div class="brand">VELUNA</div>
+            <div class="prod">Creme Lumière</div>
+            <div class="sub">Hidratação profunda · 50 g</div>
+          </div>
+        </div>
+      </div>
+      <div class="jar-caption">
+        <h3 id="jarTitle">Um pote. Um ritual.</h3>
+        <p id="jarText">Role a página e veja o Creme Lumière se abrir diante de você.</p>
+      </div>
+      <div class="jar-progress" id="jarProgress"></div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section id="ingredientes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Por dentro da fórmula</span>
+        <h2>Ingredientes que você <em>reconhece</em></h2>
+        <p class="lead">Nada de mistério: cada ativo entra na fórmula com função, concentração e origem declaradas. Toque em um ingrediente para conhecer.</p>
+      </div>
+      <div class="ing-grid">
+        <div class="ing-photo reveal"><img id="ingImg" src="aloe.jpg" alt="Ingrediente VELUNA"></div>
+        <div class="reveal">
+          <div class="ing-tabs" id="ingTabs"></div>
+          <div class="ing-detail" id="ingDetail"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="loja">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">A coleção</span>
+        <h2>Compre seu <em>ritual completo</em></h2>
+        <p class="lead">Oito fórmulas essenciais, sem excessos. Filtre por etapa, busque pelo nome e monte sua sacola — a finalização é pelo WhatsApp.</p>
+      </div>
+      <div class="shop-tools">
+        <div class="filters" id="filters"></div>
+        <input class="search" id="search" type="search" placeholder="Buscar produto…" aria-label="Buscar produto">
+        <select class="sort" id="sort" aria-label="Ordenar produtos">
+          <option value="rel">Mais vendidos</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="nota">Melhor avaliação</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- RITUAL BUILDER -->
+  <section class="ritual" id="ritual">
+    <div class="wrap ritual-grid">
+      <div class="reveal">
+        <div class="ritual-photo"><img src="ritual.webp" alt="Aplicação de máscara facial em ritual de spa"></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Diagnóstico rápido</span>
+        <h2>Monte o ritual <em>da sua pele</em></h2>
+        <p class="lead">Conte como é sua pele e o que você busca. A gente monta a ordem certa dos produtos — manhã ou noite — com o total na hora.</p>
+
+        <div class="choice-label">1 · Seu tipo de pele</div>
+        <div class="choices" data-group="pele">
+          <button class="choice" data-val="seca">Seca</button>
+          <button class="choice active" data-val="mista">Mista</button>
+          <button class="choice" data-val="oleosa">Oleosa</button>
+          <button class="choice" data-val="sensivel">Sensível</button>
+        </div>
+        <div class="choice-label">2 · Seu objetivo</div>
+        <div class="choices" data-group="objetivo">
+          <button class="choice active" data-val="hidratacao">Hidratação</button>
+          <button class="choice" data-val="luminosidade">Luminosidade</button>
+          <button class="choice" data-val="firmeza">Firmeza</button>
+          <button class="choice" data-val="calma">Calma e equilíbrio</button>
+        </div>
+        <div class="choice-label">3 · Momento do ritual</div>
+        <div class="choices" data-group="momento">
+          <button class="choice active" data-val="manha">☀ Manhã</button>
+          <button class="choice" data-val="noite">☾ Noite</button>
+        </div>
+
+        <div class="steps" id="steps"></div>
+        <div class="ritual-total">
+          <div><small style="color:#cbb99e">Ritual completo</small><div class="total" id="ritualTotal">R$ 0,00</div></div>
+          <button class="btn gold" id="addRitual">Adicionar ritual à sacola</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Resultados percebidos</span>
+        <h2>28 dias de ritual, <em>pele transformada</em></h2>
+        <p class="lead">*Pesquisa de percepção com clientes após 4 semanas de uso contínuo do ritual VELUNA.</p>
+      </div>
+      <div class="results-grid">
+        <div class="result reveal"><b><span data-count="96">0</span>%</b><span>pele mais hidratada e macia ao toque</span></div>
+        <div class="result reveal"><b><span data-count="91">0</span>%</b><span>mais luminosidade e viço natural</span></div>
+        <div class="result reveal"><b><span data-count="88">0</span>%</b><span>textura mais uniforme e suave</span></div>
+        <div class="result reveal"><b><span data-count="93">0</span>%</b><span>recomendariam para uma amiga</span></div>
+      </div>
+
+      <div class="testi reveal">
+        <span class="eyebrow">Quem usa, conta</span>
+        <div class="stars" style="font-size:1.2rem">★★★★★</div>
+        <blockquote id="testiText"></blockquote>
+        <div class="who" id="testiWho"></div>
+        <div class="dots" id="testiDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-imgs reveal">
+        <div class="main-img"><img src="colecao.jpg" alt="Coleção VELUNA sobre bancada de banheiro com espelho"></div>
+        <div class="small-img"><img src="laboratorio.webp" alt="Formulação de cosméticos em laboratório"></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">A VELUNA</span>
+        <h2>Botânica brasileira, <em>rigor de laboratório</em></h2>
+        <p class="lead">Nascemos em Ponta Grossa (PR) com uma convicção: skincare premium não precisa ser complicado nem distante. Cada fórmula passa por testes de estabilidade e avaliação dermatológica, com ativos de origem rastreável e embalagens pensadas para durar — e para serem refiladas.</p>
+        <div class="values">
+          <div class="value"><b>🌿 Vegano e cruelty-free</b><span>Nenhum ingrediente de origem animal, nenhum teste em animais. Nunca.</span></div>
+          <div class="value"><b>🔬 Testado dermatologicamente</b><span>Segurança avaliada para todos os tipos de pele, inclusive as sensíveis.</span></div>
+          <div class="value"><b>♻ Refil inteligente</b><span>Compre o pote uma vez e refis com até 30% de economia depois.</span></div>
+          <div class="value"><b>📦 Envio em 24h</b><span>Postamos em até um dia útil, com rastreio para todo o Brasil.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + CONTACT -->
+  <section id="contato">
+    <div class="wrap faq-contact">
+      <div class="reveal">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2 style="margin-bottom:1.8rem">Antes de <em>começar</em></h2>
+        <details><summary>Em quanto tempo vejo resultados?</summary><p>A hidratação é imediata. Luminosidade e textura costumam aparecer entre 2 e 4 semanas de uso contínuo, seguindo o ritual manhã e noite.</p></details>
+        <details><summary>Serve para pele sensível?</summary><p>Sim. As fórmulas são testadas dermatologicamente e livres de fragrância sintética. Se sua pele é muito reativa, comece pelo ritual “Calma e equilíbrio” e faça o teste de toque.</p></details>
+        <details><summary>Posso combinar vitamina C com outros ativos?</summary><p>Pode. No ritual da manhã, o Sérum Vitamina C vem antes do hidratante e do protetor. À noite, alterne com o Óleo de Rosa Mosqueta para potencializar a regeneração.</p></details>
+        <details><summary>Como funciona a troca?</summary><p>Você tem 30 dias para testar. Se não amar, devolvemos seu dinheiro — mesmo com o pote aberto. É só chamar no WhatsApp.</p></details>
+        <details><summary>Quais as formas de pagamento?</summary><p>Pix com 5% de desconto, cartão em até 6x sem juros e boleto. O fechamento do pedido é feito pelo WhatsApp, com atendimento humano.</p></details>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Fale com a gente</span>
+        <h2 style="margin-bottom:1.8rem">Loja &amp; <em>atendimento</em></h2>
+        <div class="contact-card">
+          <iframe title="Mapa de Ponta Grossa, PR" src="https://www.google.com/maps?q=Ponta%20Grossa%2C%20PR&output=embed" loading="lazy"></iframe>
+          <div class="contact-info">
+            <div>📍 <b>Endereço</b> · Rua das Flores, 123 — Centro, Ponta Grossa/PR</div>
+            <div>🕘 <b>Horário</b> · Seg a sáb, das 9h às 18h</div>
+            <div>💬 <b>WhatsApp</b> · (42) 99999-9999</div>
+            <div>✉️ <b>E-mail</b> · ola@veluna.com.br</div>
+            <form class="newsletter" id="newsletter">
+              <input type="email" required placeholder="Seu e-mail para receber rituais e ofertas" aria-label="Seu e-mail">
+              <button class="btn gold" type="submit">Assinar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="logo">VEL<span style="color:var(--gold2)">U</span>NA</div>
+      <p style="max-width:320px;line-height:1.7">Skincare premium feito no Brasil, com ciência, botânica e respeito pela sua pele.</p>
+    </div>
+    <div><b style="color:#fff">Navegue</b><br><a href="#experiencia">A experiência</a><br><a href="#loja">Loja</a><br><a href="#ritual">Seu ritual</a><br><a href="#sobre">Sobre</a></div>
+    <div><b style="color:#fff">Ajuda</b><br><a href="#contato">Trocas e devoluções</a><br><a href="#contato">Frete e prazos</a><br><a href="#contato">Fale conosco</a></div>
+    <div><b style="color:#fff">Social</b><br><a href="#inicio">Instagram</a><br><a href="#inicio">TikTok</a><br><a href="#inicio">Pinterest</a></div>
+  </div>
+  <div class="wrap" style="margin-top:2.5rem;border-top:1px solid #3a2c1f;padding-top:1.4rem;font-size:.85rem">© 2026 VELUNA Cosméticos · Ponta Grossa/PR · Preços e contatos de exemplo para demonstração.</div>
+</footer>
+
+<a class="wpp" href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Quero%20conhecer%20os%20produtos%20VELUNA." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">✆</a>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" aria-label="Sacola de compras">
+  <div class="drawer-head"><h3>Sua sacola</h3><button class="close-x" id="closeCart" aria-label="Fechar sacola">✕</button></div>
+  <div class="ship"><span id="shipMsg"></span><div class="ship-bar"><div class="ship-fill" id="shipFill"></div></div></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="coupon"><input id="coupon" placeholder="Cupom (tente VELUNA10)" aria-label="Cupom de desconto"><button id="applyCoupon">Aplicar</button></div>
+    <div class="tot-row"><span>Subtotal</span><span id="subTotal">R$ 0,00</span></div>
+    <div class="tot-row" id="discRow" style="display:none"><span>Desconto</span><span id="discVal"></span></div>
+    <div class="tot-row"><span>Frete</span><span id="shipVal">—</span></div>
+    <div class="tot-row grand"><span>Total</span><span id="grandTotal">R$ 0,00</span></div>
+    <button class="btn gold checkout" id="checkout">Finalizar pelo WhatsApp →</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="close-x" id="closeModal" aria-label="Fechar detalhes">✕</button>
+    <div class="modal-img"><img id="mImg" src="hero.jpg" alt="Produto VELUNA"></div>
+    <div class="modal-body">
+      <span class="card-cat" id="mCat"></span>
+      <h3 id="mName"></h3>
+      <div class="stars" id="mStars"></div>
+      <p class="lead" id="mDesc" style="font-size:1rem"></p>
+      <ul id="mBenefits"></ul>
+      <p><b>Como usar:</b> <span id="mUse" style="color:var(--muted)"></span></p>
+      <div class="price-row"><span class="price" id="mPrice"></span><span class="old" id="mOld"></span></div>
+      <div class="install" id="mInstall"></div>
+      <div class="card-actions" style="margin-top:1.2rem">
+        <span class="qty"><button id="mMinus" aria-label="Diminuir quantidade">−</button><b id="mQty">1</b><button id="mPlus" aria-label="Aumentar quantidade">+</button></span>
+        <button class="add-btn" id="mAdd">Adicionar à sacola</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
